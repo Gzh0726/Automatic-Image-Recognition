@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Model checkpoints (Weights should not be committed, use release or drive links)
+checkpoints/*.pth
+checkpoints/*.pt
+
+# Temporary/Dev files
+crash.log
+test_*.py
+test_dummy.jpg
+test_report.png
+*.log
+
+# Project specific exports
+export_results/
+output/
+*.shp
+*.shx
+*.dbf
+*.prj
+*.geojson
+*.dxf

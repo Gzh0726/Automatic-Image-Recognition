@@ -1,0 +1,28 @@
+# Core GUI
+PyQt5>=5.15.0
+
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image Processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+tifffile>=2023.1.1
+piexif>=1.1.3
+
+# Geospatial / Vectorization
+shapely>=2.0.0
+numpy>=1.24.0
+pyproj>=3.5.0
+fiona>=1.9.0
+geopandas>=0.13.0
+
+# Export
+ezdxf>=1.0.0
+pyshp>=2.3.0
+matplotlib>=3.7.0
+
+# Utilities
+requests>=2.31.0
+tqdm>=4.65.0
